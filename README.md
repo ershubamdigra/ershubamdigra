@@ -30,12 +30,6 @@ My personal portfolio showcasing my work and skills as a frontend developer.
 
 ---
 
-### 🤖 Jarvis AI
-A desktop AI assistant app built with Electron.js and Groq API — supports voice input, wake word detection, PC control, and more.
-
-🔗 [GitHub](https://github.com/ershubamdigra/Jarvis)
-
----
 
 ## 📬 Contact
 
